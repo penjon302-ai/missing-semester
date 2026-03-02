@@ -1,0 +1,1 @@
+-rwxr-xr-x@ 1 az  staff  61  2  7 18:34 semester.txt
